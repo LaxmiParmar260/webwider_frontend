@@ -4,5 +4,8 @@ const API = axios.create({
   baseURL: "http://localhost:6000/api/tasks",
 });
 
-export const fetchTasks = () => API.get("/analytics/bottlenecks");
-export const markTaskDone = (id) => API.patch(`/${id}/done`);
+// GET all tasks
+export const getTasks = () => API.get("/");
+
+// MARK DONE
+export const markDone = (id) => API.patch(`/${id}/done`);
